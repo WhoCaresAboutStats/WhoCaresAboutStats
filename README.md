@@ -59,9 +59,10 @@ Projects Celebrating:
   - WhoCaresAboutPitchComms -> Phase 2
   - WhoCaresAboutHUD -> Phase 1
 - WhoCaresAboutStealRiskVsReward + Partnership with BaseballCV
+- WhoCaresAboutCanvasFinalGradeUpdater
+- WhoCaresAbout_RetroSheet_PxP_Game
 
 Projects Focusing:
-- WCA_RetroSheet_PxP_Game
 - WhoCaresAboutResearchProject
 
 Projects Commencing:
