@@ -61,12 +61,14 @@ Projects Celebrating:
 - WhoCaresAboutStealRiskVsReward + Partnership with BaseballCV
 - WhoCaresAboutCanvasFinalGradeUpdater
 - WhoCaresAbout_RetroSheet_PxP_Game
+- WhoCaresAboutResearchProject1 -> 1984: Big Hawk-Eye Is Watching You
+- WhoCaresAboutHUD2 (Updates)
 
 Projects Focusing:
-- WhoCaresAboutResearchProject
+- WhoCaresAboutHistoricalRP1
+- WhoCaresAboutHistoricalRP2
 
 Projects Commencing:
-- WhoCaresAboutHUD2 (Updates)
 - WhoCaresAboutGMStat (Stat that quantifies the effectiveness of GMs accounting for contracts, trades, budgets, and more)
 
 Projects Dreaming:
@@ -82,4 +84,4 @@ Projects Dreaming:
 - WhoCaresAboutUnityLoadingScreens
 - WhoLTCB
 - WCA_AlchoholismAwareness -> April 2027
-
+- WhoCaresAboutBaseballInHaiti
